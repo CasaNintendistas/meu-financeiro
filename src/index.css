@@ -1,0 +1,210 @@
+
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #101714;
+  color: #ffffff;
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+  max-width: 750px;
+  margin: auto;
+}
+
+.container > h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.container > p {
+  color: #9ca9a1;
+  margin-bottom: 30px;
+}
+
+/* SALDO */
+.saldo {
+  background: linear-gradient(135deg, #087f50, #064e38);
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.saldo h3 {
+  color: #d1fae5;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.saldo h1 {
+  font-size: 36px;
+}
+
+/* RESUMO */
+.resumo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.entrada,
+.saida {
+  background: #1b2621;
+  padding: 22px;
+  border-radius: 15px;
+  border: 1px solid #29382f;
+}
+
+.entrada h3,
+.saida h3 {
+  font-size: 15px;
+  color: #aab8af;
+  margin-bottom: 12px;
+}
+
+.entrada h2 {
+  color: #22c55e;
+}
+
+.saida h2 {
+  color: #ef4444;
+}
+
+/* ADICIONAR MOVIMENTAÇÃO */
+.adicionar {
+  background: #1b2621;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  border: 1px solid #29382f;
+}
+
+.adicionar h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.adicionar input,
+.adicionar select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: #101714;
+  border: 1px solid #35453b;
+  border-radius: 9px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.adicionar input:focus,
+.adicionar select:focus {
+  border-color: #22c55e;
+}
+
+.adicionar input::placeholder {
+  color: #829087;
+}
+
+/* BOTÃO */
+.adicionar button {
+  width: 100%;
+  padding: 14px;
+  background: #16a34a;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.adicionar button:hover {
+  background: #15803d;
+  transform: translateY(-2px);
+}
+
+/* MOVIMENTAÇÕES */
+.movimentacoes {
+  background: #1b2621;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #29382f;
+}
+
+.movimentacoes h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #354039;
+  gap: 12px;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item span {
+  color: #e5e7eb;
+  font-size: 15px;
+}
+
+.item strong {
+  font-size: 15px;
+}
+
+.verde {
+  color: #22c55e;
+}
+
+.vermelho {
+  color: #ef4444;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 500px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .container > h1 {
+    font-size: 26px;
+  }
+
+  .saldo h1 {
+    font-size: 29px;
+  }
+
+  .resumo {
+    grid-template-columns: 1fr;
+  }
+
+  .adicionar,
+  .movimentacoes {
+    padding: 18px;
+  }
+
+  .item {
+    flex-wrap: wrap;
+  }
+}
+
+
